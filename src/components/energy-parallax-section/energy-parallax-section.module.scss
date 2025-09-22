@@ -1,0 +1,225 @@
+@import 'styles/variables';
+
+.parallaxSection {
+  position: relative;
+  width: 100%;
+  background: $primary-color;
+  overflow: hidden;
+  min-height: 150vh;
+}
+
+.backgroundLayer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 120%;
+  pointer-events: none;
+  z-index: 1;
+
+  .bgElement1 {
+    position: absolute;
+    top: 15%;
+    left: 10%;
+    font-size: 8rem;
+    opacity: 0.08;
+    animation: float 10s ease-in-out infinite;
+  }
+
+  .bgElement2 {
+    position: absolute;
+    top: 40%;
+    right: 15%;
+    font-size: 6rem;
+    opacity: 0.1;
+    animation: float 8s ease-in-out infinite reverse;
+    animation-delay: 2s;
+  }
+
+  .bgElement3 {
+    position: absolute;
+    bottom: 20%;
+    left: 20%;
+    font-size: 7rem;
+    opacity: 0.09;
+    animation: float 12s ease-in-out infinite;
+    animation-delay: 4s;
+  }
+}
+
+.contentLayer {
+  position: relative;
+  z-index: 2;
+  padding: 6rem 0;
+}
+
+.heroContent {
+  text-align: center;
+  margin-bottom: 8rem;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+
+  .mainTitle {
+    margin: 2rem 0 1.5rem 0;
+    background: linear-gradient(135deg, $white 0%, $yellow 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    line-height: 1.2;
+  }
+
+  .subtitle {
+    font-size: clamp(1.1rem, 1.4vw, 1.5rem);
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+  }
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 3rem;
+  margin-bottom: 8rem;
+  padding: 0 2rem;
+  justify-items: center;
+
+  .statItem {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-bottom: 1px solid rgba($gray, 0.5);
+    padding-bottom: 1rem;
+    min-width: 17rem;
+    transition: all 0.3s ease;
+    
+    h2 {
+      margin-bottom: 0.5rem;
+      font-size: clamp(2.5rem, 4vw, 4rem);
+      font-weight: 700;
+    }
+
+    p {
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    &:hover {
+      border-bottom: 1px solid rgba($yellow, 0.5);
+      transform: translateY(-2px);
+    }
+  }
+}
+
+.servicesContent {
+  display: flex;
+  flex-direction: column;
+  gap: 6rem;
+  margin-bottom: 8rem;
+
+  .serviceBlock {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+
+    @media screen and (max-width: 768px) {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      text-align: center;
+    }
+
+    .serviceText {
+      h3 {
+        margin-bottom: 1.5rem;
+        font-size: clamp(1.8rem, 1.25vw, 2.4rem);
+      }
+
+      p {
+        line-height: 160%;
+        letter-spacing: 1px;
+      }
+    }
+
+    .serviceImage {
+      img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+        border-radius: 12px;
+        transition: transform 0.3s ease;
+
+        &:hover {
+          transform: scale(1.02);
+        }
+      }
+    }
+
+    .serviceIcon {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      .iconWrapper {
+        width: 15rem;
+        height: 15rem;
+        background: rgba($yellow, 0.1);
+        border: 2px solid rgba($yellow, 0.3);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 4rem;
+        transition: all 0.3s ease;
+
+        &:hover {
+          background: rgba($yellow, 0.2);
+          border-color: rgba($yellow, 0.5);
+          transform: scale(1.05);
+        }
+      }
+    }
+
+    &:nth-child(even) {
+      .serviceImage {
+        order: -1;
+      }
+
+      @media screen and (max-width: 768px) {
+        .serviceImage {
+          order: 0;
+        }
+      }
+    }
+  }
+}
+
+.ctaSection {
+  text-align: center;
+  padding: 4rem 2rem;
+  
+  h2 {
+    margin-bottom: 1.5rem;
+    background: linear-gradient(135deg, $yellow 0%, lighten($yellow, 15%) 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  p {
+    font-size: clamp(1.1rem, 1.3vw, 1.4rem);
+    max-width: 600px;
+    margin: 0 auto;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-30px) rotate(10deg);
+  }
+} 

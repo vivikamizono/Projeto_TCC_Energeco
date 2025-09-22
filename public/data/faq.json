@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "question": "Quanto tempo leva para instalar um sistema de energia solar?",
+    "answer": "O tempo de instalação varia entre 3 a 7 dias úteis, dependendo do tamanho do sistema e complexidade da instalação."
+  },
+  {
+    "id": 2,
+    "question": "Qual é a economia esperada com energia solar?",
+    "answer": "A economia pode chegar até 95% na conta de energia elétrica. O retorno do investimento geralmente ocorre entre 4 a 6 anos."
+  },
+  {
+    "id": 3,
+    "question": "Os painéis solares funcionam em dias nublados?",
+    "answer": "Sim! Os painéis solares continuam gerando energia mesmo em dias nublados, porém com menor eficiência."
+  },
+  {
+    "id": 4,
+    "question": "Preciso de manutenção regular nos painéis?",
+    "answer": "Os painéis solares requerem manutenção mínima. Recomendamos limpeza semestral e inspeção anual."
+  },
+  {
+    "id": 5,
+    "question": "Existe financiamento disponível?",
+    "answer": "Oferecemos diversas modalidades de financiamento com parcelas que cabem no seu bolso."
+  }
+] 

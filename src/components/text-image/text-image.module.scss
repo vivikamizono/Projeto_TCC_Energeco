@@ -1,0 +1,52 @@
+@import 'styles/variables';
+
+.textImage {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  gap: clamp(2rem, 2.05vw, 4rem);
+  
+  &.reversed {
+    flex-direction: column;
+  }
+  
+  @media screen and (min-width: 900px) {
+    display: grid;
+    grid-template-columns: 1fr .8fr;
+    align-items: center;
+    justify-items: center;
+    min-height: 80vh;
+
+    &.reversed {
+      grid-template-columns: .7fr 1fr;
+    }
+  }
+
+  .image {
+    width: 100%;
+    max-width: clamp(35rem, 28.645vw, 55rem);
+    justify-self: center;
+  }
+
+  .text {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(1.6rem, 1.25vw, 2.4rem);
+
+    :is(h2) {
+      font-size: clamp(2.4rem, 2.29166vw, 4.4rem);
+      font-family: $secondary-font;
+    }
+
+    :is(p) {
+      font-size: clamp(1.4rem, .9375vw, 1.8rem);
+      font-family: $secondary-font;
+    }
+  }
+
+  &.reversed {
+    .image {
+      order: -1;
+    }
+  }
+}

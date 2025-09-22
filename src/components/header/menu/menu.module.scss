@@ -1,0 +1,108 @@
+@import 'styles/variables';
+
+.menuIcon {
+  color: #ffffff;
+  justify-self: start;
+  padding: 0.5rem;
+  background-color: transparent;
+
+  svg {
+    fill: #ffffff;
+    width: clamp(1.8rem, 1.43vw, 2.8rem);
+    height: clamp(1.8rem, 1.43vw, 2.8rem);
+    transition: fill 0.15s ease;
+  }
+
+  &:hover {
+    background-color: transparent !important;
+
+    svg {
+      fill: #ffce0b;
+    }
+  }
+}
+
+.drawer {
+  .closeIcon {
+    padding: 0.5rem;
+    background-color: transparent;
+
+    svg {
+      fill: #ffffff;
+      width: clamp(1.8rem, 1.43vw, 2.8rem);
+      height: clamp(1.8rem, 1.43vw, 2.8rem);
+      transition: fill 0.15s ease;
+
+      &:hover {
+        fill: #ffce0b;
+      }
+    }
+
+    &:hover {
+      background-color: transparent !important;
+
+      svg {
+        fill: #ffce0b;
+      }
+    }
+  }
+
+  .list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(1rem, 1.04vw, 2rem);
+    margin-top: 4rem;
+
+    .listItem {
+      background-color: transparent;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: fit-content;
+      margin-inline: auto;
+  
+      .link {
+        color: #ffffff;
+        position: relative;
+        text-decoration: none;
+        font-size: clamp(1.6rem, 1.04vw, 2rem);
+        font-weight: 400;
+        transition: color 0.3s ease;
+        font-family: $primary-font;
+  
+        &:active {
+          color: $yellow;
+        }
+      }
+  
+      .line {
+        width: 0;
+        height: 2px;
+        background-color: $yellow;
+        transition: width 0.3s ease;
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+      }
+  
+      &:hover {
+        background-color: transparent !important;
+        color: $yellow !important;
+
+        .line {
+          width: 100%;
+        }
+      }
+
+      &:has(.link.active) {
+        .line {
+          width: 100%;
+        }
+      }
+    }
+  }
+}

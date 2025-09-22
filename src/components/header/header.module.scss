@@ -1,0 +1,30 @@
+@import 'styles/variables';
+
+.header {
+  padding-block: .4rem;
+  position: fixed;
+  width: 100%;
+  z-index: 1000;
+  backdrop-filter: blur(1rem) saturate(120%);
+
+  .container {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 1fr minmax(0, 1fr);
+    align-items: center;
+    justify-items: center;
+
+    .logo {
+      max-width: 100%;
+      width: clamp(14rem, 11.458vw, 20rem);
+      transition: opacity .3s;
+
+      @media screen and (min-width: 320px) {
+        min-width: clamp(14rem, 11.458vw, 20rem);
+      }
+      
+      &:hover {
+        opacity: .8;
+      }
+    }
+  }
+}

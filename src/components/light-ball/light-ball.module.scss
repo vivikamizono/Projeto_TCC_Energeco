@@ -1,0 +1,27 @@
+@import 'styles/variables';
+
+.lightBall {
+  position: absolute;
+  width: 25rem;
+  height: 25rem;
+  background-color: $gray;
+  border-radius: 50%; 
+  opacity: 0.5;
+  z-index: 1;
+  filter: blur(17rem);
+  top: 0;
+  right: 50%;
+  transform: translate(50%, 0%);
+  z-index: -1;
+  opacity: 0.3;
+  animation: initialOpacity 2s forwards;
+}
+
+@keyframes initialOpacity {
+  0% {
+    opacity: 0.1;
+  }
+  100% {
+    opacity: 0.5;
+  }
+}

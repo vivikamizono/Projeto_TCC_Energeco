@@ -1,0 +1,10 @@
+@import 'styles/variables';
+
+.container {
+  max-width: $page-width;
+  margin-inline: auto;
+
+  &.fullWidth {
+    max-width: 100%;
+  }
+}

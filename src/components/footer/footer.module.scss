@@ -1,0 +1,98 @@
+@import 'styles/variables';
+
+.footer {
+  background: $primary-color;
+  border-top: 1px solid rgba($secondary-color, 0.1);
+  padding: 4rem 0 2rem;
+
+  .content {
+    .main {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 3rem;
+      margin-bottom: 3rem;
+
+      @media screen and (min-width: 768px) {
+        grid-template-columns: 1fr 2fr;
+        gap: 4rem;
+      }
+
+      .brand {
+        .logo {
+          width: 120px;
+          height: auto;
+          margin-bottom: 1rem;
+        }
+
+        .description {
+          max-width: 300px;
+          line-height: 1.6;
+        }
+      }
+
+      .links {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 2rem;
+
+        .linkGroup {
+          .linkTitle {
+            margin-bottom: 1rem;
+            font-weight: 500;
+          }
+
+          .linkList {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+
+            li {
+              margin-bottom: 0.75rem;
+              cursor: pointer;
+              transition: color 0.3s ease;
+
+              &:hover {
+                color: $yellow;
+              }
+
+              &:last-child {
+                margin-bottom: 0;
+              }
+            }
+          }
+
+          .contactInfo {
+            > * {
+              margin-bottom: 0.75rem;
+
+              &:last-child {
+                margin-bottom: 0;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 2rem;
+      border-top: 1px solid rgba($secondary-color, 0.1);
+      flex-wrap: wrap;
+      gap: 1rem;
+
+      @media screen and (max-width: 768px) {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .social {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+      }
+    }
+  }
+} 

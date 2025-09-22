@@ -1,0 +1,63 @@
+{
+  "hero": {
+    "overline": "Energia do Futuro",
+    "title": "Transformando o mundo através da energia limpa",
+    "subtitle": "Descubra como nossas soluções inovadoras estão revolucionando o setor energético"
+  },
+  "stats": [
+    {
+      "id": 1,
+      "value": "95%",
+      "label": "Eficiência Solar",
+      "duration": 2500,
+      "delay": 300
+    },
+    {
+      "id": 2,
+      "value": "1000+",
+      "label": "Projetos Instalados",
+      "duration": 3000,
+      "delay": 600
+    },
+    {
+      "id": 3,
+      "value": "25+",
+      "label": "Anos de Garantia",
+      "duration": 2000,
+      "delay": 900
+    }
+  ],
+  "services": [
+    {
+      "id": 1,
+      "title": "Energia Solar Fotovoltaica",
+      "description": "Painéis solares de última geração com eficiência máxima. Tecnologia que garante 25+ anos de geração confiável com redução de até 95% na conta de energia.",
+      "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=500&h=300&fit=crop",
+      "alt": "Painéis Solares"
+    },
+    {
+      "id": 2,
+      "title": "Energia Eólica",
+      "description": "Turbinas modernas que capturam a força dos ventos para gerar energia limpa e renovável. Fonte inesgotável ideal para grandes consumidores.",
+      "image": "https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=500&h=300&fit=crop",
+      "alt": "Energia Eólica"
+    },
+    {
+      "id": 3,
+      "title": "Armazenamento Inteligente",
+      "description": "Sistemas de baterias de íon-lítio para energia 24/7. Autonomia completa com backup automático e gestão inteligente do consumo.",
+      "icon": "🔋"
+    }
+  ],
+  "cta": {
+    "title": "Pronto para o futuro sustentável?",
+    "subtitle": "Junte-se a milhares de pessoas que já fazem parte da revolução energética"
+  },
+  "background": {
+    "elements": [
+      { "icon": "⚡", "id": 1 },
+      { "icon": "☀️", "id": 2 },
+      { "icon": "🌱", "id": 3 }
+    ]
+  }
+} 

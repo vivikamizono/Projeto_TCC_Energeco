@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "name": "Vivo",
+    "logo": "/assets/images/partners/vivo.png"
+  },
+  {
+    "id": "2",
+    "name": "Parceiro 2",
+    "logo": "/assets/images/partners/partner2.png"
+  },
+  {
+    "id": "3",
+    "name": "Parceiro 3",
+    "logo": "/assets/images/partners/partner3.png"
+  },
+  {
+    "id": "4",
+    "name": "Parceiro 4",
+    "logo": "/assets/images/partners/partner4.png"
+  },
+  {
+    "id": "5",
+    "name": "Parceiro 5",
+    "logo": "/assets/images/partners/partner5.png"
+  },
+  {
+    "id": "6",
+    "name": "Parceiro 6",
+    "logo": "/assets/images/partners/partner6.png"
+  }
+] 
